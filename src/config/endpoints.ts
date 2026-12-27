@@ -5,6 +5,11 @@ export const API_REFRESH_TOKEN = '/auth/refresh-token';
 export const API_FORGOT_PASSWORD = '/auth/forgot-password';
 export const API_RESET_PASSWORD = '/auth/reset-password';
 
+// Chat endpoints
+export const API_CHAT_ADMIN_CONVERSATIONS = '/chat/admin/conversations';
+export const API_CHAT_ADMIN_CONVERSATION_MESSAGES = (id: string) => `/chat/admin/conversations/${id}/messages`;
+export const API_CHAT_ADMIN_CONVERSATION_STATUS = (id: string) => `/chat/admin/conversations/${id}/status`;
+
 // Admin endpoints
 export const API_ADMIN_DASHBOARD_STATS = '/admin/dashboard/stats';
 export const API_ADMIN_USERS = '/users';
