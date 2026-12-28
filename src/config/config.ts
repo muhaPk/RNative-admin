@@ -1,6 +1,12 @@
+const apiBaseUrl = import.meta.env.VITE_API_BASE_URL;
+
+if (import.meta.env.PROD && !apiBaseUrl) {
+  throw new Error('VITE_API_BASE_URL is required for production builds');
+}
+
 // API Configuration
 export const API_CONFIG = {
-  BASE_URL: import.meta.env.VITE_API_BASE_URL || 'http://localhost:3000/api/v1',
+  BASE_URL: apiBaseUrl || 'http://localhost:3001/api/v1',
   TIMEOUT: 10000, // 10 seconds
   HEADERS: {
     'Content-Type': 'application/json',

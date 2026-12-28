@@ -1,11 +1,11 @@
 import { useEffect, useRef } from 'react';
 import { useAuthStore } from '../store/auth.store.simple';
 import { API_CONFIG } from '../config/config';
-import { ChatMessage } from '../types/chat';
+import { ChatConversation, ChatMessage } from '../types/chat';
 
 type Handlers = {
   onMessage?: (conversationId: string, message: ChatMessage) => void;
-  onConversationUpdated?: (conversation: any) => void;
+  onConversationUpdated?: (conversation: Partial<ChatConversation> & { id: string }) => void;
 };
 
 export function useChatSocket(handlers: Handlers) {

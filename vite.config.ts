@@ -5,7 +5,7 @@ import svgr from "vite-plugin-svgr";
 // https://vite.dev/config/
 export default defineConfig({
   server: {
-    allowedHosts: ["admin.pulsenotification.com"],
+    allowedHosts: ["admin.pulsenotification.com", "admin.rnative.app"],
   },
   plugins: [
     react(),
